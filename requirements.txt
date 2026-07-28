@@ -1,0 +1,31 @@
+# Core ML stack — pin these exactly, order matters
+transformers==4.37.2
+tokenizers==0.15.2
+huggingface_hub==0.20.3
+peft==0.7.1
+accelerate==0.25.0
+
+# Auxiliary
+sentencepiece
+einops
+scipy
+
+# Voice pipeline
+openai-whisper
+gTTS
+deep-translator
+soundfile
+
+# Gradio UI — install as single transaction
+gradio==4.44.1
+gradio-client==1.3.0
+websockets==12.0
+click==8.1.7
+typer==0.12.5
+fastapi==0.115.0
+pydantic==2.9.2
+
+# Standard
+torch>=2.0.0
+Pillow
+numpy
